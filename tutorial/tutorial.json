@@ -1,13 +1,13 @@
 {
-  \"category\": \"教程\",
-  \"tutorials\": [
+  "category": "教程",
+  "tutorials": [
     {
-      \"tutorial_name\": \"苹果的生存课1—刷怪笼改造\",
-      \"tutorial_url\": \"https://raw.githubusercontent.com/wiki/hesuxiang/mincreafting/tutorial/mcbbs_apple/mcbbs_apple1.html\"
+      "tutorial_name": "苹果的生存课1—刷怪笼改造",
+      "tutorial_url": "https://raw.githubusercontent.com/wiki/hesuxiang/mincreafting/tutorial/mcbbs_apple/mcbbs_apple1.html"
      },
     {
-      \"tutorial_name\": \"苹果的生存课2—必学之刷铁机\",
-      \"tutorial_url\": \"https://raw.githubusercontent.com/wiki/hesuxiang/mincreafting/tutorial/mcbbs_apple/mcbbs_apple2.html\"
+      "tutorial_name": "苹果的生存课2—必学之刷铁机",
+      "tutorial_url": "https://raw.githubusercontent.com/wiki/hesuxiang/mincreafting/tutorial/mcbbs_apple/mcbbs_apple2.html"
      }
   ]
 }
